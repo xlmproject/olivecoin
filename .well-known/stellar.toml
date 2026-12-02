@@ -5,14 +5,14 @@ NETWORK_PASSPHRASE = "Public Global Stellar Network ; September 2015"
 ORG_NAME = "Olive"
 ORG_URL = "https://olivecoin.pages.dev/"
 ORG_DESCRIPTION = "Olive (OLV) is a digital asset issued on the Stellar network. This website provides project information, issuer identification, and links to public Stellar network resources."
-ORG_LOGO = "https://olivecoin.pages.dev/0live.png"
+ORG_LOGO = "https://olivecoin.pages.dev/Olive.png"
 
 [[CURRENCIES]]
 code = "OLIVE"
 issuer = "GA24DB5FRJQTEK2OO4DBM7W5FYQ3GQF5I45GD7HRCS4ZG5AD2TUYLBCT"
 name = "Olive"
 desc = "Olive (OLV) is a community-oriented digital asset issued on the Stellar blockchain. The project uses an olive-inspired identity and aims to provide a recognizable token presence within the Stellar ecosystem. Stellar is an open-source blockchain network designed for fast, low-cost payments and the issuance and transfer of digital assets. Asset information and issuer identity can be checked on public Stellar ledgers and explorers. This description is informational and does not represent a promise of value, return, liquidity, or market availability."
-image = "https://olivecoin.pages.dev/0live.png"
+image = "https://olivecoin.pages.dev/Olive.png"
 display_decimals = 7
 
 
